@@ -18,7 +18,7 @@ SSM parameter, `/skysql/byoa/metadata`:
 
 ```json
 {
-  "template_version": "1.0.0",
+  "template_version": "1.0.1",
   "deployment_method": "terraform",
   "org_id": "<ORG_ID>",
   "orchestration_account_id": "<ACCOUNT_ID>",

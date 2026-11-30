@@ -190,6 +190,7 @@ data "aws_iam_policy_document" "networking" {
       "ec2:ModifyVpcAttribute",
       "ec2:ModifyVpcEndpoint",
       "ec2:ModifyVpcEndpointServicePermissions",
+      "ec2:RejectVpcEndpointConnections",
       "ec2:ReleaseAddress",
       "ec2:RevokeSecurityGroupEgress",
       "ec2:RevokeSecurityGroupIngress",

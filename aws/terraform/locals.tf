@@ -9,7 +9,7 @@ locals {
 
   orchestration_role_arn = aws_iam_role.skysql_orchestration.arn
 
-  template_version    = "1.0.0"
+  template_version    = "1.0.1"
   metadata_param_name = "/skysql/byoa/metadata"
 
   # Deployment metadata written to SSM once every other resource succeeds.

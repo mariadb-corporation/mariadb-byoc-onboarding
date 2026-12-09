@@ -30,7 +30,7 @@ Parameters:
 Mappings:
   TemplateMetadata:
     Version:
-      Value: '1.0.0'
+      Value: '1.0.1'
     ParameterName:
       Value: /skysql/byoa/metadata
 
@@ -971,6 +971,7 @@ Resources:
               - ec2:ModifyVpcAttribute
               - ec2:ModifyVpcEndpoint
               - ec2:ModifyVpcEndpointServicePermissions
+              - ec2:RejectVpcEndpointConnections
               - ec2:ReleaseAddress
               - ec2:RevokeSecurityGroupEgress
               - ec2:RevokeSecurityGroupIngress
